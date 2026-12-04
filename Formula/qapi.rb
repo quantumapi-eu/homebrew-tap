@@ -5,21 +5,21 @@
 class Qapi < Formula
   desc "QuantumAPI CLI - Quantum-safe encryption from your terminal"
   homepage "https://quantumapi.eu"
-  version "1.11.0"
+  version "1.11.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/quantumapi-eu/qapi-cli/releases/download/v1.11.0/qapi_1.11.0_darwin_amd64.tar.gz"
-      sha256 "22449ecd71daef76034193db472c7fdcb3e308b58831d622302c987e6ab04c9b"
+      url "https://github.com/quantumapi-eu/qapi-cli/releases/download/v1.11.1/qapi_1.11.1_darwin_amd64.tar.gz"
+      sha256 "7509c064bd867e0fb30147b3b3d70750db55b6dd691345f8c57b6cd6b34be91b"
 
       define_method(:install) do
         bin.install "qapi"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/quantumapi-eu/qapi-cli/releases/download/v1.11.0/qapi_1.11.0_darwin_arm64.tar.gz"
-      sha256 "c5d28814862ec75e78dfa275e809475ad03f6336807fa7ad5bb7b9502538b0bb"
+      url "https://github.com/quantumapi-eu/qapi-cli/releases/download/v1.11.1/qapi_1.11.1_darwin_arm64.tar.gz"
+      sha256 "de8c03e02137bcfe5fc5c8047e5732503c9dd414023aa80b255e8334bd991945"
 
       define_method(:install) do
         bin.install "qapi"
@@ -29,15 +29,15 @@ class Qapi < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/quantumapi-eu/qapi-cli/releases/download/v1.11.0/qapi_1.11.0_linux_amd64.tar.gz"
-      sha256 "b667daa291d00eb655ea3497ff699be2b59d110d060e87f7e35c38148798eaab"
+      url "https://github.com/quantumapi-eu/qapi-cli/releases/download/v1.11.1/qapi_1.11.1_linux_amd64.tar.gz"
+      sha256 "518606087a488a35d991b7f3612e261662e66a1af8018e1dd15525fc22a5e860"
       define_method(:install) do
         bin.install "qapi"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/quantumapi-eu/qapi-cli/releases/download/v1.11.0/qapi_1.11.0_linux_arm64.tar.gz"
-      sha256 "1fa113783632424c5543e619eb4b0c712c7efc58526e9fff70e5894c86826b35"
+      url "https://github.com/quantumapi-eu/qapi-cli/releases/download/v1.11.1/qapi_1.11.1_linux_arm64.tar.gz"
+      sha256 "6b94071cac4c883a7d25bf4e8b74f1e36b00c44149dbc6273952e90437a8085b"
       define_method(:install) do
         bin.install "qapi"
       end
